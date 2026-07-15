@@ -1,0 +1,31 @@
+{
+  "name": "@tenexity/meridian-po-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Meridian Inbound PO Tracker — portal-embedded shipment visibility module for wholesale distributors.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "gen:map": "node build-assets/gen-map.ts",
+    "dev": "vite",
+    "build": "npm run gen:map && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:check": "node db/check.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.2.17",
+    "drizzle-kit": "^0.28.1",
+    "topojson-client": "^3.1.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10",
+    "vitest": "^2.1.4"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.36.4"
+  }
+}

@@ -1,0 +1,34 @@
+/* Tenexity design tokens (PRD §10). Exposed as CSS custom properties on the
+   module root so a client brand can override without forking (FR-9). */
+.mpt {
+  --mpt-bg: #060709;
+  --mpt-surface: #1e293b;
+  --mpt-surface-2: #172033;
+  --mpt-surface-3: #0f1626;
+  --mpt-border: #24324a;
+  --mpt-border-soft: #1c2740;
+
+  --mpt-blue: #1a7bff;
+  --mpt-blue-dim: #1560c4;
+  --mpt-blue-glow: rgba(26, 123, 255, 0.35);
+
+  --mpt-text: #ffffff;
+  --mpt-text-2: #94a3b8;
+  --mpt-text-3: #6b7280;
+
+  --mpt-in-transit: #1a7bff;
+  --mpt-ofd: #22c55e;
+  --mpt-delayed: #f59e0b;
+  --mpt-exception: #ef4444;
+  --mpt-delivered: #64748b;
+  --mpt-label: #6b7280;
+
+  --mpt-radius: 14px;
+  --mpt-radius-sm: 10px;
+  --mpt-gap: 20px;
+
+  --mpt-title: Georgia, "Times New Roman", serif;
+  --mpt-body: Arial, Helvetica, sans-serif;
+
+  --mpt-shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 12px 32px rgba(0, 0, 0, 0.45);
+}
