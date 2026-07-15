@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meridian Inbound PO Tracker — Crestline Supply Co.</title>
+    <style>
+      html, body { margin: 0; background: #f4f6fa; min-height: 100vh; }
+      /* Simulated portal chrome so the embed reads in context. */
+      .portal-bar {
+        height: 52px; background: #ffffff; border-bottom: 1px solid #e2e8f0;
+        display: flex; align-items: center; gap: 18px; padding: 0 24px;
+        font-family: Arial, sans-serif; color: #475569; font-size: 13px;
+      }
+      .portal-bar .brand { color: #0f172a; font-weight: 700; letter-spacing: .02em; }
+      .portal-bar .brand b { color: #1a7bff; }
+      .portal-bar nav { display: flex; gap: 18px; }
+      .portal-bar nav a { color: #475569; text-decoration: none; }
+      .portal-bar nav a.active { color: #0f172a; }
+      .portal-bar .spacer { flex: 1; }
+    </style>
+  </head>
+  <body>
+    <div class="portal-bar">
+      <span class="brand">Crestline<b>Supply</b> Portal</span>
+      <nav>
+        <a href="#">Catalog</a>
+        <a href="#">Orders</a>
+        <a href="#" class="active">Inbound Tracking</a>
+        <a href="#">Invoices</a>
+        <a href="#">Account</a>
+      </nav>
+      <span class="spacer"></span>
+      <span>purchasing@crestlinesupply.com</span>
+    </div>
+
+    <!-- The module, embedded exactly as a client portal would mount it. -->
+    <meridian-po-tracker></meridian-po-tracker>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

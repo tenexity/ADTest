@@ -1,0 +1,45 @@
+/* Tenexity design tokens — light theme. Exposed as CSS custom properties on the
+   module root so a client brand can override without forking (FR-9). */
+.mpt {
+  --mpt-bg: #f4f6fa;
+  --mpt-surface: #ffffff;
+  --mpt-surface-2: #f8fafc;
+  --mpt-surface-3: #eef2f7;
+  --mpt-border: #cbd5e1;
+  --mpt-border-soft: #e2e8f0;
+
+  --mpt-blue: #1a7bff;
+  --mpt-blue-dim: #1560c4;
+  --mpt-blue-glow: rgba(26, 123, 255, 0.18);
+
+  --mpt-text: #0f172a;
+  --mpt-text-2: #475569;
+  --mpt-text-3: #94a3b8;
+
+  --mpt-in-transit: #1a7bff;
+  --mpt-ofd: #16a34a;
+  --mpt-delayed: #d97706;
+  --mpt-exception: #dc2626;
+  --mpt-delivered: #64748b;
+  --mpt-label: #94a3b8;
+
+  /* Map surface */
+  --mpt-land: #e2e8f1;
+  --mpt-land-stroke: #c4d0e0;
+  --mpt-state-stroke: #d3dce8;
+  --mpt-map-top: #eef3fb;
+  --mpt-map-bottom: #e3e9f3;
+  --mpt-label-fill: #1e293b;
+  --mpt-label-halo: #ffffff;
+  --mpt-node-fill: #ffffff;
+
+  --mpt-radius: 14px;
+  --mpt-radius-sm: 10px;
+  --mpt-gap: 20px;
+
+  --mpt-title: Georgia, "Times New Roman", serif;
+  --mpt-body: Arial, Helvetica, sans-serif;
+
+  --mpt-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset, 0 1px 2px rgba(15, 23, 42, 0.06),
+    0 10px 24px rgba(15, 23, 42, 0.08);
+}
