@@ -21,18 +21,20 @@ export interface StatusStyle {
   glow: string; // rgba for map beacons
 }
 
+// Colors chosen for legibility on a light surface; they also render the map
+// routes and beacons.
 export const STATUS_STYLE: Record<CanonicalStatus, StatusStyle> = {
-  LABEL_CREATED: { label: "Label Created", color: "#6B7280", glow: "rgba(107,114,128,0.55)" },
-  PICKED_UP: { label: "Picked Up", color: "#94A3B8", glow: "rgba(148,163,184,0.6)" },
-  IN_TRANSIT: { label: "In Transit", color: "#1A7BFF", glow: "rgba(26,123,255,0.65)" },
-  OUT_FOR_DELIVERY: { label: "Out for Delivery", color: "#22C55E", glow: "rgba(34,197,94,0.65)" },
+  LABEL_CREATED: { label: "Label Created", color: "#64748B", glow: "rgba(100,116,139,0.55)" },
+  PICKED_UP: { label: "Picked Up", color: "#64748B", glow: "rgba(100,116,139,0.6)" },
+  IN_TRANSIT: { label: "In Transit", color: "#1A7BFF", glow: "rgba(26,123,255,0.6)" },
+  OUT_FOR_DELIVERY: { label: "Out for Delivery", color: "#16A34A", glow: "rgba(22,163,74,0.6)" },
   DELIVERED: { label: "Delivered", color: "#64748B", glow: "rgba(100,116,139,0.5)" },
 };
 
 export const OVERLAY_STYLE: Record<Exclude<StatusOverlay, null>, StatusStyle> = {
-  DELAYED: { label: "Delayed", color: "#F59E0B", glow: "rgba(245,158,11,0.7)" },
-  EXCEPTION: { label: "Exception", color: "#EF4444", glow: "rgba(239,68,68,0.7)" },
-  STALLED: { label: "Stalled", color: "#F59E0B", glow: "rgba(245,158,11,0.6)" },
+  DELAYED: { label: "Delayed", color: "#D97706", glow: "rgba(217,119,6,0.65)" },
+  EXCEPTION: { label: "Exception", color: "#DC2626", glow: "rgba(220,38,38,0.65)" },
+  STALLED: { label: "Stalled", color: "#D97706", glow: "rgba(217,119,6,0.6)" },
 };
 
 /** Effective color: overlay wins over base status (delays/exceptions shout). */
